@@ -1,6 +1,12 @@
 
 ### Welcome to the CS5551_Pegasus_Lab_Assignments wiki!
 
+> TEAM-4(1)
+Name:K N V SAI INDRA KUMAR
+ID:10
+Name:Sravya  Para
+ID:25
+
 This wiki pages gives you brief description on installing the first android application using the android studio.
 
 1.Download and install android studio 
