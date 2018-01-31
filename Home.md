@@ -33,6 +33,8 @@ This wiki pages gives you brief description on installing the first android appl
 
 ![](https://github.com/Saikumar5679/CS5551_Pegasus_Lab_Assignments/blob/master/Documentation/as_code.JPG)
 
-9.Edit the code in the activity module and make changes and save it 
+9.Edit the code in the activity module and make changes and save it after building the application it would display as the shown below
+
+`NOTE:It takes more time when you are building app for the first time in your PC`
 
 ![](https://github.com/Saikumar5679/CS5551_Pegasus_Lab_Assignments/blob/master/Documentation/code_in_5P.JPG)
