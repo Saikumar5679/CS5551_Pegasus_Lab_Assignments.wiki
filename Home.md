@@ -48,3 +48,5 @@ This wiki pages gives you brief description on installing the first android appl
 `NOTE:It takes more time when you are building app for the first time in your PC`
 
 ![](https://github.com/Saikumar5679/CS5551_Pegasus_Lab_Assignments/blob/master/Documentation/code_in_5P.JPG)
+
+[Reference](https://code.tutsplus.com/tutorials/creating-android-hello-world-applications--mobile-12731)
