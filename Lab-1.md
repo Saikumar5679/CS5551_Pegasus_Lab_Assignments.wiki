@@ -9,7 +9,7 @@ ID:10
 
 Name: **Sravya  Para**
 
-Partner-2 [Wiki link]( https://github.com/sravyapara/CS5551_team04_labassignments/wiki/ASE_Lab_assignment1)
+Partner-2 [Wiki]link https://github.com/sravyapara/CS5551_team04_labassignments/wiki/ASE_Lab_assignment1)
 
 ID:25
 
